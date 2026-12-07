@@ -107,7 +107,7 @@ int main(void)
   while (1)
   {
 	uint32_t counter;
-	bool test = false;
+	volatile bool test = false;
 	char msg[128] = "";
 
 	HAL_GPIO_TogglePin(LED_GPIO_Port, LED_Pin);
